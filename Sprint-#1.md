@@ -25,5 +25,5 @@ Smart LED is multi-colored, offering the ability to display images, custom text,
 [Pastebin](https://pastebin.com/Mn8A4kHJ)
 
 # Video Demonstration
-[Youtube]
+[Youtube](https://youtu.be/H0sHcTxIe08)
 
