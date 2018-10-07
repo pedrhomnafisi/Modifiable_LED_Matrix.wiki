@@ -17,8 +17,12 @@ For businesses, eateries, college students, etc. Anyone who is looking for a ful
 # Burndown Chart
 [Chart](https://imgur.com/a/WVTPpP2)
 
+# Requirements
+
 # Source Code
 [Pastebin](https://pastebin.com/Mn8A4kHJ)
+
+# Tests
 
 # Video Demonstration
 [Youtube](https://youtu.be/H0sHcTxIe08)
