@@ -19,13 +19,21 @@ For businesses, eateries, college students, etc. Anyone who is looking for a ful
 
 # Requirements
 The LED matrix shall display the exact text that is inputted by the user.
+
 The LED matrix shall display the correct size of the text that is desired by the user.
+
 The LED matrix shall display the correct color of the text that is desired by the user.
+
 The LED matrix shall display the correct animation of the text that is desired by the user.
+
 The LED matrix shall set up within ten seconds after the user sends the signal to the Arduino.
+
 The LED matrix shall display the correct picture that is desired by the user.
+
 The LED matrix shall be able to have multiple slides to loop through to display.
+
 The system shall check for updates to what the user wants displayed on the LED matrix every 5 seconds.
+
 The GUI shall be used to take user input to be sent to the LED matrix.
 
 # Source Code
