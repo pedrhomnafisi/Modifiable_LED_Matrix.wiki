@@ -32,9 +32,9 @@ The LED matrix shall display the correct picture that is desired by the user.
 
 The LED matrix shall be able to have multiple slides to loop through to display.
 
-The system shall check for updates to what the user wants displayed on the LED matrix every 5 seconds.
-
 The GUI shall be used to take user input to be sent to the LED matrix.
+
+The system shall check for updates on what the user wants displayed on the LED matrix every 5 seconds.
 
 # Source Code
 [Pastebin](https://pastebin.com/Mn8A4kHJ)
