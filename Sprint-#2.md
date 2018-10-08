@@ -40,7 +40,7 @@ The system shall check for updates on what the user wants displayed on the LED m
 All files can be found in the code portion of this repository as well as in its branches
 
 # Tests
-All files can be found in the code portion of this repository
+All files can be found in the code portion of this repository as well as in its branches
 
 # Video Demonstration
 [Youtube](https://www.youtube.com/watch?v=tVDD1muOhsA)
