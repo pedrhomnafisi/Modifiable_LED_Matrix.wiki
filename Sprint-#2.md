@@ -37,7 +37,7 @@ The GUI shall be used to take user input to be sent to the LED matrix.
 The system shall check for updates on what the user wants displayed on the LED matrix every 5 seconds.
 
 # Source Code
-All files can be found in the code portion of this repository
+All files can be found in the code portion of this repository as well as in its branches
 
 # Tests
 All files can be found in the code portion of this repository
